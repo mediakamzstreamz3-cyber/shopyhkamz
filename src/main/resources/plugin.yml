@@ -1,0 +1,11 @@
+name: ShardShop
+version: 1.0
+main: me.shop.ShopPlugin
+api-version: '1.21'
+softdepend: [Vault]
+commands:
+  shop: {description: Open the shop}
+  tags: {description: Buy and equip tags}
+  shards: {description: See your Shards, usage: "/shards [give <player> <amount>]"}
+permissions:
+  shop.admin: {default: op}
